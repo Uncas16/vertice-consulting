@@ -68,6 +68,8 @@ T = {
 '2007 – 2017': ('2007 – 2017', '2007 – 2017'),
 'Elegir la plataforma correcta y llevarla hasta el go-live.': ('Choose the right platform and take it through go-live.', 'Escolher a plataforma certa e levá-la até o go-live.'),
 'Hubo un problema al enviar. Inténtalo de nuevo en unos minutos.': ('Something went wrong. Please try again in a few minutes.', 'Houve um problema no envio. Tente novamente em alguns minutos.'),
+'tiendas y oficinas conectadas en una red corporativa SD-WAN, con migración a AWS y planes de continuidad operacional.': ('stores and offices connected through a corporate SD-WAN network, with migration to AWS and business continuity plans.', 'lojas e escritórios conectados em uma rede corporativa SD-WAN, com migração para a AWS e planos de continuidade operacional.'),
+'Infraestructura y seguridad · LATAM': ('Infrastructure and security · LATAM', 'Infraestrutura e segurança · América Latina'),
 "Diplomado en Ciberseguridad": ("Diploma in Cybersecurity", "Diploma em Cibersegurança"),
 "Preparación CISM (Certified Information Security Manager) — Packt": ("CISM (Certified Information Security Manager) preparation — Packt", "Preparação CISM (Certified Information Security Manager) — Packt"),
 ", desde la estrategia": (", from strategy", ", da estratégia"),
